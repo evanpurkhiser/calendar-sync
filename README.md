@@ -18,13 +18,14 @@ Edit `configuration` at the top of `Code.ts`:
 
 ## Deploy
 
-1. Run `pnpm install`.
-2. Create a new Apps Script project at https://script.google.com.
-3. Paste the compiled JS (`pnpm exec tsc` or copy `Code.ts` directly — Apps Script
-   accepts TypeScript-flavored JS) into the project.
+1. `pnpm install`
+2. `pnpm build` — compiles `Code.ts` to `dist/Code.js`.
+3. Paste the contents of `dist/Code.js` into a new Apps Script project at
+   https://script.google.com.
 4. Add a time-driven trigger that runs `syncEvents` on the cadence you want.
 
 ## Dev
 
+- `pnpm build` — tsc.
 - `pnpm format` / `pnpm format:check` — oxfmt.
 - `pnpm lint` — oxlint.

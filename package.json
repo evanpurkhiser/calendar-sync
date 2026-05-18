@@ -5,6 +5,7 @@
   "private": true,
   "description": "Google Apps Script that syncs events between two calendars",
   "scripts": {
+    "build": "tsc",
     "lint": "oxlint .",
     "format": "oxfmt .",
     "format:check": "oxfmt --check ."
@@ -13,6 +14,7 @@
     "@evanpurkhiser/oxc-config": "^0.8.0",
     "@types/google-apps-script": "^1.0.0",
     "oxfmt": "^0.50.0",
-    "oxlint": "1.62.0"
+    "oxlint": "1.62.0",
+    "typescript": "^6.0.3"
   }
 }
