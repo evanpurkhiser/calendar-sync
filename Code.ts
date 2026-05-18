@@ -13,6 +13,7 @@ const configuration = {
   calendarTo: 'evan.purkhiser@sentry.io',
   calendarFrom: 'evanpurkhiser@gmail.com',
   patterns: ['.*'],
+  syncedColor: CalendarApp.EventColor.GRAY,
 };
 
 function sameTimes(source: CalendarEvent, synced: CalendarEvent) {
@@ -54,6 +55,7 @@ function createSyncedEvent(
       )
     : calendar.createEvent(title, source.getStartTime(), source.getEndTime(), opts);
   created.setVisibility(CalendarApp.Visibility.PRIVATE);
+  created.setColor(configuration.syncedColor as unknown as string);
   created.removeAllReminders();
   return created;
 }
