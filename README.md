@@ -2,6 +2,12 @@
 
 A Google Apps Script that copies events from one Google Calendar into another.
 
+> [!NOTE]
+> I built this to mirror events from my personal calendar onto my work calendar,
+> so coworkers wouldn't schedule meetings on top of things like dentist
+> appointments. Synced events are private, so the title and details aren't
+> visible — just a busy block.
+
 Synced events are created as `Synced: <original title>`, marked private, stripped of
 reminders, and tagged with a configurable event color so they can be grouped under a
 Google Calendar label (e.g. "Synced"). Each run reconciles: events whose source has
