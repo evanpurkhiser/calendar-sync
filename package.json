@@ -11,7 +11,7 @@
     "format:check": "oxfmt --check ."
   },
   "devDependencies": {
-    "@evanpurkhiser/oxc-config": "^0.8.0",
+    "@evanpurkhiser/oxc-config": "^0.26.0",
     "@types/google-apps-script": "^1.0.0",
     "oxfmt": "^0.50.0",
     "oxlint": "1.62.0",

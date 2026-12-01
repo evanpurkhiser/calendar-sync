@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@evanpurkhiser/oxc-config'

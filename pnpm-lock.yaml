@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@evanpurkhiser/oxc-config':
-        specifier: ^0.8.0
-        version: 0.8.0(oxlint@1.62.0)
+        specifier: ^0.26.0
+        version: 0.26.0(oxlint@1.62.0)
       '@types/google-apps-script':
         specifier: ^1.0.0
         version: 1.0.100
@@ -26,8 +26,8 @@ importers:
 
 packages:
 
-  '@evanpurkhiser/oxc-config@0.8.0':
-    resolution: {integrity: sha512-hk2a8Jk30Gn8WxOKqiaIKxmxloQeTtVv30doXpTrS9gXV9ive6sLJc1XGvaR56cSpEK2zjWBMZnktLS31a/c2w==}
+  '@evanpurkhiser/oxc-config@0.26.0':
+    resolution: {integrity: sha512-ZmpGMq+XIOij5+xDkKYfXzOTqn0xzbneN/JSTYNCi9tK4ikWEHCBpdzRTJEGuuwMSt3BWM1K2eUYf/Kapimmmw==}
     peerDependencies:
       oxlint: '>=1.56.0'
 
@@ -309,7 +309,7 @@ packages:
 
 snapshots:
 
-  '@evanpurkhiser/oxc-config@0.8.0(oxlint@1.62.0)':
+  '@evanpurkhiser/oxc-config@0.26.0(oxlint@1.62.0)':
     dependencies:
       oxlint: 1.62.0
 

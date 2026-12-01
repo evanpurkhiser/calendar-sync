@@ -2,11 +2,11 @@ type CalendarEvent = GoogleAppsScript.Calendar.CalendarEvent;
 type Calendar = GoogleAppsScript.Calendar.Calendar;
 
 type StaleReason = 'source deleted' | 'source moved';
-type ClassifiedEvent = {
+interface ClassifiedEvent {
   event: CalendarEvent;
   sourceId: string;
   reason: StaleReason | null;
-};
+}
 
 const configuration = {
   searchDays: 14,
